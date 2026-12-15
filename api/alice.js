@@ -24,7 +24,7 @@ async function searchGoogle(query) {
         hl: "ru",
         num: 5
       }),
-      signal: AbortSignal.timeout(1000)
+      signal: AbortSignal.timeout(5000)
     }
   );
 
@@ -78,7 +78,7 @@ ${searchResults || "Поиск не проводился."}
           maxOutputTokens: 350
         }
       }),
-      signal: AbortSignal.timeout(2800)
+      signal: AbortSignal.timeout(10000)
     }
   );
 
